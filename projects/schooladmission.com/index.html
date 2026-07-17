@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html>
+<head>
+   <title>Admission Form</title>
+</head>
+<!--Style Coding Start-->
+<style>
+   *{
+   padding: 0;
+   margin: 0;
+   box-sizing: border-box;
+   }
+   hr{
+    width: 95%;
+    height: 4px;
+    background-color: forestgreen;
+    margin-top: 5px;
+   }
+   #requirment{
+      font-family: sans-serif;
+      margin-left: 50px;
+      font-size: 20px;
+   }
+   #one,#three,#five,#six,#seven,#eigth,#nine,#ten,#eleven{
+      width: 300px;
+      height: 25px;
+      margin-top: 25px;
+      margin-left: 80px;
+      margin-right: 250px;
+      border: none;
+      background-color: rgba(0, 0, 0, 0.2);
+      padding: 15px;
+   }
+   #eleven{
+      margin-left: 70px;
+   }
+   #eigth{
+      margin-left: 70px;
+   }
+   #nine{
+      margin-left: 55px;
+   }
+   #six{
+      margin-left: 75px;
+   }
+   #seven{
+      margin-left: 55px;
+   }
+   #four{
+      margin-left: 45px;
+   }
+   #ten{
+      margin-left: 98px;
+   }
+   #submitbtn,#resetbtn{
+      width: 200px;
+      padding: 5px;
+      box-shadow: 0 0 7px gray;
+      background-color: white;
+      height: 50px;
+      font-family: century gothic;
+      font-weight: bold;
+      border: none;
+      margin-top: 10px;
+      font-size: 20px;
+   }
+   #submitbtn:hover,#resetbtn:hover{
+      background-color: black;
+      color: white;
+   }
+   #student_img {
+   width: 200px;
+   height: 260px;
+   border: 2px solid black;
+   margin-top: -420px;
+   margin-left: 580px;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-weight: bold;
+   color: white;
+   text-shadow: 1px 1px 2px black;
+}
+#certificate_img {
+   width: 540px;
+   height: 370px;
+   border: 2px solid black;
+   margin-top: -160px;
+   margin-right: 10px;
+   float: right;
+   margin-left: 600px;
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   font-weight: bold;
+   color: white;
+   text-shadow: 1px 1px 2px black;
+}
+#action_buttons {
+   margin-left: 530px;
+   display: flex;
+   margin-top: -200px;
+   gap: 5px;
+   flex-direction: column;
+}
+</style>
+<!--Style Coding End-->    
+<body>
+<script>
+function certificate() {
+   var file = document.getElementById("two").files[0];
+   var div = document.getElementById("certificate_img");
+   var imageURL = URL.createObjectURL(file);
+   div.style.backgroundImage = `url('${imageURL}')`;
+   div.textContent = ""; 
+}
+   function photos() {
+   var file = document.getElementById("four").files[0];
+   var div = document.getElementById("student_img");
+   var imageURL = URL.createObjectURL(file);
+   div.style.backgroundImage = `url('${imageURL}')`;
+   div.textContent = ""; 
+}
+
+function resetForm() {
+    document.querySelector("form").reset(); // Clear all inputs
+    document.getElementById("student_img").style.backgroundImage = "";
+    document.getElementById("student_img").textContent = "Student Image"; // Reset preview
+}
+
+</script>
+<center>
+   <a href="https://www.bing.com/ck/a?!&&p=08618c47d8d367e5aa2f02a922f21003dc0b61cdd480c484effdba3e8ff1d397JmltdHM9MTc1NDM1MjAwMA&ptn=3&ver=2&hsh=4&fclid=0e5e43eb-b62f-6daf-2dc7-55c8b7296c37&psq=green+meadows+school+moradabad+logo+png&u=a1aHR0cHM6Ly9ncmVlbm1lYWRvd3MuZWR1Y2F0aW9uLw&ntb=1"><img src="images/school.webp" height="120px"></a><hr>
+</center>
+<form>
+   <div id="requirment">
+      Student Name <input type="text" name="Student Name" id="one" placeholder="Enter Your Name">
+      Previous Class Certificate &nbsp &nbsp <input type="file" name="Previous Class Certificate" accept=".jpg,.png" id="two" onchange="certificate()" required="required"><br>
+      Father's Name <input type="text" name="Father's Name" id="three" placeholder="Mr.">
+      Upload Student Photos <input type="file" name="Upload Student Photos" accept=".jpg,.png" id="four" onchange="photos()" required="required"><br>
+      Mother's Name<input type="text" name="Mother's Name" id="five" placeholder="Mrs."><br>
+      Mobile Number <input type="number" name="Mobile Number" id="six" placeholder="91+"><br>
+      Alternate Number <input type="number" name="Alternate Mobile Number" id="seven" placeholder="91+"><br>
+      Student Email Id<input type="email" name="Email Id" id="eigth" placeholder="@gmail.com"><br>
+      Student Password<input type="password" name="Password" id="nine" placeholder="Enter Strong Password" required="required"><br>
+      Date Of Birth <input type="date" name="Date Of Birth" id="ten"><br>
+      Monthly Income <input type="number" name="Monthly Income" id="eleven" placeholder="---- rupee">
+
+<center>
+<center>
+   <div id="action_buttons">
+      <input type="submit" value="Admit Now!" id="submitbtn"><br>
+      <button type="button" onclick="resetForm()" id="resetbtn">Reset</button>
+   </div>
+
+   </div>
+   <div id="student_img">Student Image</div>
+   <div id="certificate_img">Certificate Image</div>
+</form>
+
+</body>
+</html>

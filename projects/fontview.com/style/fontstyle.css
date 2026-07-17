@@ -1,0 +1,196 @@
+@charset "utf-8";
+
+body{
+	padding: 0;
+	margin: 0;
+	overflow-x: hidden;
+}
+
+/*Header Coading Start*/
+header{
+	width: 100%;
+	height: 80px;
+	background-color: lightblue;
+	margin-top: -21px;
+}
+
+#sitename{
+	text-align: center;
+	font-family: sans-serif;
+	color: dodgerblue;
+	padding-top: 16px;
+}
+
+#righttagname{
+	float: right;
+	font-family: century gothic;
+	margin-top: -17px;
+	margin-right: 5px;
+	color: indianred;
+}
+
+#lefttagname{
+	float: left;
+	font-family: century gothic;
+	margin-top: -17px;
+	margin-left: 5px;
+	color: indianred;
+}
+/*Header Coading End*/
+
+/*Section Coading Start*/
+section{
+	width: 70%;
+	height: 500px;
+	float: right;
+	margin-right: -159px;
+	padding-left: 35px;
+	background-color: rgba(178, 198, 209, 1.0);
+	box-sizing: border-box;
+}
+
+.fontbtn{
+	width: 20%;
+	height: 50px;
+	border: 2px solid black;
+	border-radius: 25px 50px;
+	margin: 15px;
+	box-sizing: border-box;
+	cursor: pointer;
+}
+.fontbtn:hover{
+	background-color: yellow;
+	border-width: 5px;
+	box-shadow: 5px 5px grey;
+}
+/*Section Coading End*/
+#inputbox{
+	width: 29.98%;
+	height: 500px;
+	float: left;
+	margin-top: -20px;
+	box-sizing: border-box;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+#textarea{
+	width: 90%;
+	height: 90px;
+	font-size: 35px;
+	text-align: center;
+	border-radius: 50px 50px 10px 10px;
+	border: 7px groove greenyellow;
+	box-sizing: border-box;
+	animation: rgbbox infinite 5s;
+}
+@keyframes rgbbox{
+	0%{border-color: greenyellow;}
+	25%{border-color: red;}
+	50%{border-color: dodgerblue;}
+	75%{border-color: forestgreen;}
+	100%{border-color: greenyellow;}
+}
+/*Nav Coading Start*/
+nav{
+    width: 100%;
+    height: 150px;
+    float: left;
+	background-color: lightblue;
+    box-sizing: border-box;
+}
+
+#colour{
+	text-align: center;
+	font-size: 30px;
+	font-family: sans-serif;
+	margin-top: 15px;
+	text-decoration: underline;
+    text-shadow: 5px 2px 3px red;
+}
+
+#colourbtn{
+	width: 8%;
+	height: 45px;
+	border-width: 5px;
+	border-color: darkred;
+	border-radius: 17px 17px;
+	font-size: 18px;
+	font-family: sans-serif;
+	box-sizing: border-box;
+	cursor: pointer;
+}
+#colourbtn:hover{
+	height: 50px;
+	font-weight: bold;
+	box-shadow: 2px 2px 4px red;
+	font-size: 25px;
+	border-width: 2px;
+}
+
+div{
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+/*Nav Coading End*/
+
+/*Footer Coading Start*/
+footer{
+	width: 100%;
+	height: 300px;
+	background-color: black;
+	float: left;
+	box-sizing: border-box;
+}
+#developer{
+	text-align: center;
+	color: white;
+	font-family: sans-serif;
+	font-weight: bold;
+	text-decoration: underline;
+}
+#developerinfo{
+	float: left;
+	color: white;
+	font-family: century gothic;
+	margin-left: 100px;
+}
+h4{
+    float: left;
+	color: white;
+	font-family: century gothic;
+	margin-top: 80px;
+	line-height: 30px;
+	margin-left: -280px;
+}
+#socialplatform{
+	float: right;
+	color: white;
+	font-family: century gothic;
+	margin-right: 100px;
+}
+#ytlogo{
+	height: 65px;
+	width: 65px;
+	float: right;
+	margin-top: 83px;
+	margin-right: 50px;
+}
+
+#pinterestlogo{
+	height: 70px;
+	width: 130px;
+	float: right;
+	margin-right: -210px;
+	margin-top: 83px;
+}
+
+#facebooklogo{
+	height: 80px;
+	width: 80px;
+	float: right;
+	margin-top: 75px;
+	margin-right: -300px;
+}
+/*Footer Coading End*/

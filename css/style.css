@@ -1,0 +1,459 @@
+@charset "UTF-8";
+
+body {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+#menu {
+    display: none;
+}
+
+@media(max-width: 992px) {
+    .desktop-menu {
+        display: none;
+    }
+
+    .slicknav_menu {
+        display: block;
+    }
+}
+
+@media(min-width: 992px) {
+    .desktop-menu {
+        display: block;
+    }
+
+    .slicknav_menu {
+        display: none;
+    }
+}
+
+.desktop-menu {
+    width: 100%;
+    background: #ffffff;
+    box-shadow: 0px 5px 8px #323232;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    z-index: 9999;
+}
+
+.desktop-menu li {
+    padding: 20px;
+    float: right;
+}
+
+.desktop-menu li a {
+    text-decoration: none;
+    color: #323232;
+    font-family: "Maven Pro", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+}
+
+.desktop-menu li:hover {
+    background: #0879b1e8;
+}
+
+.desktop-menu li:hover a {
+    color: #fff;
+}
+
+.desktop-menu .brand-name {
+    float: left;
+    padding: 10px 15px;
+}
+
+.brand-name a {
+    text-decoration: none;
+    color: #0879b1e8;
+    font-family: "Maven Pro", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+}
+
+.my-project {
+    padding: 0px 100px;
+    margin: 30px 0px 60px 0px;
+}
+
+#project-heading {
+    text-align: center;
+    font-family: "Maven Pro", sans-serif;
+    font-weight: 600;
+    font-size: 40px;
+    color: #323232;
+}
+
+@media(max-width: 450px) {
+    .my-project {
+        padding: 0px 20px;
+    }
+}
+
+@media(max-width: 770px) {
+    .my-project {
+        padding: 0px 50px;
+    }
+}
+
+#main-container {
+    width: 100%;
+    display: flex;
+    margin: 30px 0px 30px 0px;
+}
+
+#container {
+    width: 25%;
+    padding: 0px 20px;
+}
+
+#container:hover {
+    transform: translateY(-10px);
+    transition: 0.5s ease;
+}
+
+#col {
+    width: 100%;
+    padding: 50px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0px 5px 10px #ccc;
+    border-bottom: 4px solid #009aed;
+    border-radius: 5px;
+}
+
+#col h2 {
+    font-family: "Maven Pro", sans-serif;
+    font-weight: 600;
+    font-size: 30px;
+    color: #323232;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+#col p {
+    text-align: center;
+    font-family: "Maven Pro", sans-serif;
+    font-weight: 400;
+    color: #797c81;
+    margin: 0px;
+}
+
+#icon_box {
+    width: 100px;
+    height: 100px;
+    background: #d9f2fe;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#icon_box span {
+    font-size: 60px;
+    color: #009aed;
+}
+
+
+/* my skill section */
+.row_two,
+.row_three,
+.row_four,
+.row_five {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#ayush_pic {
+    filter: drop-shadow(5px 3px 6px rgba(0, 0, 0, 0.5));
+}
+
+#ayush_pic:hover {
+    transform: translateY(-5px);
+    filter: drop-shadow(5px 3px 6px steelblue);
+    transition: transform 0.4s ease;
+}
+
+.col-left {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    float: left;
+}
+
+.col-right {
+    width: 50%;
+    float: left;
+    padding: 30px;
+}
+
+.col-right h1 {
+    font-family: "Maven Pro", sans-serif;
+    text-align: center;
+}
+
+.progress_box {
+    width: 100%;
+    background-color: #ddd;
+    height: 20px;
+    margin-bottom: 20px;
+}
+
+.progress_barHTML {
+    width: 0%;
+    background: forestgreen;
+    height: 20px;
+    text-align: center;
+}
+
+.col-right label {
+    font-family: "Maven Pro", sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.progress_box span {
+    color: white;
+    font-family: "Maven Pro", sans-serif;
+}
+
+.progress_barCSS2 {
+    width: 0%;
+    background: indianred;
+    height: 20px;
+    text-align: center;
+}
+
+.progress_barCSS3 {
+    width: 0%;
+    background: orange;
+    height: 20px;
+    text-align: center;
+}
+
+.progress_barJavaScript {
+    width: 0%;
+    background: dodgerblue;
+    height: 20px;
+    text-align: center;
+}
+
+.progress_barjQuery {
+    width: 0%;
+    background: black;
+    height: 20px;
+    text-align: center;
+}
+
+
+/* project work */
+.col {
+    width: 30%;
+    height: auto;
+}
+
+.project {
+    width: 100%;
+    height: auto;
+    text-align: center;
+    padding: 5px;
+    box-shadow: 0px 0px 10px #e0e0e0;
+}
+
+.project:hover {
+    box-shadow: 0px 0px 8px dimgray;
+    transform: translateY(-5px);
+    transition: 0.3s ease-in-out;
+}
+
+#p_name {
+    margin: 0;
+    padding: 0;
+    font-family: "Maven Pro", sans-serif;
+    background-color: #ccc;
+    padding: 10px 0;
+}
+
+#p_name a {
+    text-decoration: none;
+    color: black;
+}
+
+#p_name a:hover {
+    color: #0a4372;
+    transition: 0.3s;
+}
+
+/* what people say */
+.col_three {
+    width: 33.33%;
+    height: auto;
+    padding: 20px;
+}
+
+.user {
+    width: 100%;
+    height: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.user:hover {
+    transform: translateY(-3px);
+    box-shadow: 0px 0px 5px #ccc;
+    transition: 0.3s ease-in-out;
+}
+
+.user-top {
+    display: flex;
+}
+
+.user-pic img {
+    border-radius: 50%;
+    width: 100px;
+    height: 100px;
+}
+
+.user-name h2 {
+    font-family: "Maven Pro", sans-serif;
+    padding: 0px 20px;
+    margin-bottom: 0px;
+}
+
+.user-name small {
+    font-family: "Maven Pro", sans-serif;
+    padding: 0px 20px;
+}
+
+.user-bottom p {
+    font-family: "Maven Pro", sans-serif;
+    font-size: 15px;
+    text-align: justify;
+}
+
+footer {
+    width: 100%;
+    height: auto;
+    background: #D9F2FE;
+    padding: 5px;
+}
+
+.col_five {
+    font-family: "Maven Pro", sans-serif;
+    width: 33.33%;
+    padding: 15px;
+}
+
+.col_five h1 {
+    padding: 0;
+    color: #323232;
+}
+
+#follow {
+    padding: 0;
+    color: #323232;
+    margin-top: 0;
+    margin-left: 55%;
+}
+
+address {
+    font-style: normal;
+    color: #000000d2;
+    font-size: 18px;
+    line-height: 30px;
+    font-weight: 500;
+}
+
+.col_five a {
+    font-size: 45px;
+    margin: 10px 15px;
+    float: right;
+}
+
+.col_five a:hover {
+    transform: translateY(-5px);
+    text-shadow: 0px 0px 4px dodgerblue;
+    transition: 0.5s ease-in-out;
+}
+
+#developer {
+    text-align: center;
+    font-family: "Maven Pro", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+
+@media(max-width: 1024px) {
+    #follow {
+        margin-left: 45%;
+    }
+}
+
+@media(max-width: 768px) {
+    #main-container {
+        flex-direction: column;
+    }
+
+    #container {
+        width: 100%;
+        padding: 0px 20px;
+        margin-bottom: 30px;
+    }
+
+    .col {
+        width: 100%;
+        margin: 10px 0px;
+    }
+
+    .project img {
+        height: 250px;
+    }
+
+    .col_left,
+    .col-right {
+        width: 100%;
+    }
+
+    .row_two,
+    .row_three,
+    .row_four,
+    .row_five {
+        flex-direction: column;
+    }
+
+    .col_three,
+    .col_five {
+        width: 100%;
+    }
+
+    .col_five h1 {
+        margin-left: 0;
+    }
+
+    #follow {
+        margin-left: 0;
+    }
+
+    .col_five a {
+        margin: 0;
+        margin-right: 5px;
+        font-size: 40px;
+        float: left;
+    }
+}
